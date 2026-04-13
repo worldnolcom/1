@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* 优化中文字体呈现，使其更接近原生 App 质感 */
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+body {
+    background-color: #f2f3f5;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+/* 导航栏 */
+.header {
+    height: 54px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    background: #fff;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+.nav-title {
+    flex: 1;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.icon-back, .icon-more {
+    font-size: 18px;
+    width: 40px;
+}
+
+/* 主卡片 */
+.main-card {
+    padding: 20px 16px;
+}
+
+.event-row {
+    display: flex;
+    margin-bottom: 18px;
+}
+
+.event-img {
+    width: 70px;
+    height: 96px;
+    border-radius: 4px;
+    margin-right: 14px;
+    object-fit: cover;
+}
+
+.event-info {
+    flex: 1;
+}
+
+.order-id {
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.event-title {
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 6px;
+}
+
+.event-loc {
+    font-size: 12px;
+    color: #888;
+}
+
+.facepass-container {
+    background: #f0f4ff;
+    border-radius: 10px;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.facepass-link {
+    color: #5d5fef;
+    text-decoration: underline;
+    font-weight: 700;
+    margin: 0 4px;
+}
+
+.facepass-btn {
+    border: 1px solid #5d5fef;
+    background: #fff;
+    color: #5d5fef;
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* 列表板块 */
+.info-section {
+    padding: 22px 16px;
+    border-top: 8px solid #f2f3f5;
+}
+
+/* --- 这里是增加黑线的部分 --- */
+.section-hd {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    padding-bottom: 12px; /* 给黑线留出呼吸空间 */
+    border-bottom: 2px solid #000; /* 标志性的粗黑底线 */
+    display: block; /* 确保占据整行以显示线条 */
+}
+
+.row {
+    display: flex;
+    margin-bottom: 11px;
+    font-size: 14px;
+    align-items: flex-start;
+}
+
+.label {
+    width: 100px; 
+    color: #888;
+    flex-shrink: 0;
+}
+
+.value {
+    color: #000;
+    font-weight: 500;
+    padding-left: 10px; 
+}
+
+.text-blue { color: #5d5fef; }
+.text-red { color: #ff4d4f; font-weight: 600 !important; }
+
+/* 虚线样式 */
+.dash-line {
+    border: none;
+    border-top: 1px dashed #e5e5e5;
+    margin: 16px 0;
+}
+
+.total-box {
+    margin-top: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.total-label {
+    width: auto;
+    font-weight: 700;
+    color: #000 !important;
+}
+
+.total-val {
+    flex: 1;
+    text-align: right; 
+    font-size: 20px;
+    color: #5d5fef;
+    font-weight: 800;
+}
+
+/* 座位卡片 */
+.seat-box {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 5px;
+}
+
+.seat-id {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+/* 按钮区 */
+.action-bar {
+    padding: 20px 16px
